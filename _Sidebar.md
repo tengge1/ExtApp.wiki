@@ -1,4 +1,4 @@
-[首页](https://github.com/tengge1/ExtApp/wiki/首页)
+[首页](https://github.com/tengge1/ExtApp/wiki/Home)
 
 [项目架构](https://github.com/tengge1/ExtApp/wiki/项目架构)
 
